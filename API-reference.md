@@ -8,6 +8,14 @@ This page documents the main ChRIS web-based API. It is organized according to m
 
 There is one base object in the system, the <tt>chris</tt> object itself. It is responsible for user login, session management, user configuration, etc.
 
+### methods
+
+method | parameters | typical return
+------------------------------------
+<tt>login</tt> | <tt>user='<userName>'</tt> | fdsaf
+               | <tt>passwd=<passwd></tt>   | fsdafd
+
+
 ## <tt>homePage</tt> object
 
 ## <tt>plugin</tt> object

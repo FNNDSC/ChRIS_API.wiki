@@ -48,5 +48,16 @@ GET /Feeds/1234/DataViews/Plugins
 
 ### PUT verbs
 
+#### Create a new Feed 
+
+````
+PUT /Feeds/new
+````
+
+#### Create a new DataView in a given plugin
+
+````
+PUT /Feeds/1234/DataView/new
+````
 
 

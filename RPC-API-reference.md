@@ -1,8 +1,8 @@
-# API reference
+# RPC API reference
 
 ## Overview
 
-This page documents the main ChRIS web-based API. It is organized according to main logical components, including the base objects, the homepage objects, plugin objects, feed objects, etc.
+This page documents the main ChRIS web-based RPC API. It is organized according to main logical components, including the base objects, the homepage objects, plugin objects, feed objects, etc.
 
 ## Structure of JSON objects returned by ChRIS 
 

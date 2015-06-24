@@ -10,7 +10,9 @@ Two API paradigms are available: a REST API and a more conventional RPC-type API
 
 ### RPC API decomposition
 
-For the most part, API calls consist of the following components:
+The RPC API maps closely to the actual internal programming interface of the ChRIS system, and as such can be more powerful and expressive. In the same vein, it is also more complex, and potentially more unstable.
+
+For the most part, API calls consist of the following components that map in a one-to-one fashion to internal programming constructs in the ChRIS system:
 
 | named keyword   | meaning  |
 |-----------------|----------|

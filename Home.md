@@ -2,7 +2,7 @@
 
 The ChRIS_API project is the main development site for version 3 of the Children's Research Integration System (ChRIS), codename "Ultron".
 
-ChRIS "Ultron" is designed as fully-fledged web-service, with a clean separation between the front end "controller" components and the back end engine. Indeed, the front end can be a fully fledged web-based session with the immersive UI experience, or it can be a set of command-line interactions.
+ChRIS "Ultron" is designed as fully-fledged web-service, with a clean separation between the front end "controller" components and the back end engine. Indeed, the front end can be a fully fledged web-based session with the immersive UI experience, or it can be a set of command-line <tt>curl</tt> interactions.
 
 Two API paradigms are available: a REST API and a more conventional RPC-type API.
 

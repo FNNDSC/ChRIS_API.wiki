@@ -25,7 +25,7 @@ GET /v1/Feeds/1234
 #### Get a list of Plugins at the Feed level
 
 ````
-GET /Feeds/Plugins
+GET /v1/Feeds/Plugins
 ````
 
 #### Get a list of dataviews for a given feed

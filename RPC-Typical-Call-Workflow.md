@@ -1,4 +1,4 @@
-# Typical Call Workflow
+# RPC Typical Call Workflow
 
 ## Abstract
 
@@ -23,13 +23,14 @@ login
 ### create a feed containing image data members
 
 First, get the list of Feeds:
-
+````
 chris.homePage.feeds_organize(schema='default')
-
+````
 Get list of plugins, set one, and run it:
 
+````
 chris.homePage.plugin.getList()
 chris.homePage.plugin.set('file_browser')
 chris.homePage.plugin.run()
-
+````
 

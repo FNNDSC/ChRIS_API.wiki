@@ -4,7 +4,11 @@ The ChRIS_API project is the main development site for version 3 of the Children
 
 ChRIS "Ultron" is designed as fully-fledged web-service, with a clean separation between the front end "controller" components and the back end engine. Indeed, the front end can be a fully fledged web-based session with the immersive UI experience, or it can be a set of command-line interactions.
 
-## API decomposition
+Two API paradigms are available: a REST API and a more conventional RPC-type API.
+
+## RPC API
+
+### RPC API decomposition
 
 For the most part, API calls consist of the following components:
 
@@ -16,15 +20,15 @@ For the most part, API calls consist of the following components:
 | auth            | an authorization token component |
 | session         | the session/state control |
 
-### object
+#### object
 
-### method
+#### method
 
-### parameters
+#### parameters
 
-### auth
+#### auth
 
-### session
+#### session
 
 
 

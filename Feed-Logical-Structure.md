@@ -39,25 +39,26 @@ o
               +-- 'contents': plugins applicable to data
               |
               +-- 'selected': plugin that has been selected, and all relevant control data
-              |
-              +--'data'
-                    |
-                    +--'visualView'
-                    |       |
-                    |       +-- 'contents': data pertinent to visual view
-                    |
-                    +--'fileView'
-                    |       |
-                    |       +-- 'contents': data pertinent to file browser view
-                    |
-                    +--'plugin'
+                      |
+                      +--'data'
                             |
-                            +-- 'contents': plugins applicable to data
+                            +--'visualView'
+                            |       |
+                            |       +-- 'contents': data pertinent to visual view
                             |
-                            +-- 'selected': plugin that has been selected, and all relevant control data
-                            :
-                            :
-                            :
+                            +--'fileView'
+                            |       |
+                            |       +-- 'contents': data pertinent to file browser view
+                            |
+                            +--'plugin'
+                                    |
+                                    +-- 'contents': plugins applicable to data
+                                    |
+                                    +-- 'selected': plugin that has been selected, and all relevant control data
+                                             |
+                                             +--'data'
+                                                   :
+                                                   :
                             
 ```
 

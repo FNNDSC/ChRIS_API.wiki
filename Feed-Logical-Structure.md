@@ -70,27 +70,36 @@ o
                             
 ```
 
-As is evident in the tree view above, a Feed contains at the "top" level four elements: 'comment', 'title', 'note', and 'data'.
+As is evident in the tree view above, a Feed contains at the "top" level four elements: 
 
-## title
+* <tt>title</tt>
+* <tt>note</tt>
+* <tt>comment</tt>
+* <tt>data<tt>
+
+## <tt>title</tt>
 
 This is the title of the Feed and can contain UI elements (delete, share, etc).
 
-## note
+## <tt>note</tt>
 
-The 'note' element is a rich-text (HTML) widget allowing for free form annotations to the Feed. This can be a textual description of an experiment, images, links, etc.
+The <tt>note</tt> element is a rich-text (HTML) widget allowing for free form annotations to the Feed. This can be a textual description of an experiment, images, links, etc.
 
-## comment
+## <tt>comment</tt>
 
-The 'comment' element is a slashdot-style set of comments made by various users who share the Feed.
+The <tt>comment</tt> element is a slashdot-style set of comments made by various users who share the Feed.
 
-## data
+## <tt>data</tt>
 
-The 'data' element is the main center point of the Feed. It contains a 'visualView' (i.e. an embedded visual viewer), a 'fileView' (i.e. an embedded file system browser), and a 'plugin' element.
+The <tt>data</tt> element is the main center point of the Feed. It contains a
 
-## plugin
+*<tt>visualView</tt>: an embedded visual viewer
+*<tt>fileView</tt>: an embedded file system browser
+*<tt>plugin</tt>: a plugin element that itself contains a nested/variable tree
 
-The 'plugin' element defines the transition from one data view to another. It contains the following elements:
+## <tt>plugin</tt>
+
+The <tt>plugin</tt> element defines the transition from one data view to another. It contains the following elements:
 
 * <tt>contents</tt>: a list of plugins that can operate on the contents of the 'data' container
 * <tt>treeInfo</tt>: a list of branches from this level. Each plugin that is run against the 'data' container will create a new <tt>selected-<N></tt> tree.

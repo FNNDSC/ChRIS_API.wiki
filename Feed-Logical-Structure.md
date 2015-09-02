@@ -93,9 +93,9 @@ The <tt>comment</tt> element is a slashdot-style set of comments made by various
 
 The <tt>data</tt> element is the main center point of the Feed. It contains a
 
-*<tt>visualView</tt>: an embedded visual viewer
-*<tt>fileView</tt>: an embedded file system browser
-*<tt>plugin</tt>: a plugin element that itself contains a nested/variable tree
+* <tt>visualView</tt>: an embedded visual viewer
+* <tt>fileView</tt>: an embedded file system browser
+* <tt>plugin</tt>: a plugin element that itself contains a nested/variable tree
 
 ## <tt>plugin</tt>
 

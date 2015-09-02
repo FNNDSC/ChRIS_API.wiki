@@ -4,7 +4,7 @@
 This page describes the logical structure of a ChRIS Feed element.
 
 ## Feed
-A Feed is essentially a nested container:
+A Feed is essentially a nested container that can be described in a directory tree-like structure. This organization also facilitates REST API type addressing.
 
 ```
 o
@@ -36,11 +36,13 @@ o
       |
       +--'plugin'
               |
+              +-- 'treeInfo': addressing information for selected plugins at this level
+              |
               +-- 'contents': plugins applicable to data
               |
-              +-- 'selected': plugin that has been selected
+              +-- 'selected-0': plugin '0' that has been selected
                       |
-                      +-- 'contents': control data relevant to plugin
+                      +-- 'contents': information and control data relevant to plugin
                       |
                       +--'data'
                             |
@@ -54,11 +56,13 @@ o
                             |
                             +--'plugin'
                                     |
-                                    +-- 'contents': plugins applicable to data
+                                    +-- 'treeInfo': addressing information for selected plugins at this level
                                     |
-                                    +-- 'selected': plugin that has been selected
+                                    +-- 'contents': information and control data relevant to plugin
+                                    |
+                                    +-- 'selected-0': plugin that has been selected
                                              |
-                                             +-- 'contents': control data relevant to plugin
+                                             +-- 'contents': information and control data relevant to plugin
                                              |
                                              +--'data'
                                                    :

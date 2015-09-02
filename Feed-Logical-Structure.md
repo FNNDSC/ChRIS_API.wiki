@@ -61,6 +61,14 @@ o
                                     +-- 'contents': information and control data relevant to plugin
                                     |
                                     +-- 'selected-0': plugin that has been selected
+                                    |        |
+                                    |        +-- 'contents': information and control data relevant to plugin
+                                    |        |
+                                    |        +--'data'
+                                    |              :
+                                    |              :
+                                    |
+                                    +-- 'selected-1': plugin that has been selected
                                              |
                                              +-- 'contents': information and control data relevant to plugin
                                              |
@@ -106,3 +114,21 @@ The <tt>plugin</tt> element defines the transition from one data view to another
 * <tt>selected-0</tt>: a branch to the results of the first plugin that had been selected.
 * <tt>selected-1</tt>: a branch to the results of the second plugin that might have been selected at this level.
 
+## REST calls
+
+The REST calls closely mirror the Feed tree structure.
+
+### Getting a Feed
+
+```
+GET /v1/Feed/ID_1
+```
+
+### Getting an element from a Feed
+
+```
+GET /v1/Feed/ID_1/note
+GET /v1/Feed/ID_1/title
+GET /v1/Feed/ID_1/comment
+GET /v1/Feed/ID_1/data
+```

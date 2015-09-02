@@ -38,7 +38,9 @@ o
               |
               +-- 'contents': plugins applicable to data
               |
-              +-- 'selected': plugin that has been selected, and all relevant control data
+              +-- 'selected': plugin that has been selected
+                      |
+                      +-- 'contents': control data relevant to plugin
                       |
                       +--'data'
                             |
@@ -54,7 +56,9 @@ o
                                     |
                                     +-- 'contents': plugins applicable to data
                                     |
-                                    +-- 'selected': plugin that has been selected, and all relevant control data
+                                    +-- 'selected': plugin that has been selected
+                                             |
+                                             +-- 'contents': control data relevant to plugin
                                              |
                                              +--'data'
                                                    :

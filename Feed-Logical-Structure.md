@@ -12,10 +12,6 @@ o
  |
  +--'desc': An internal description
  |
- +--'comment'
- |     |
- |     +-- 'contents': Some comment
- |
  +--'title'
  |     |
  |     +-- 'contents': Title of the Feed
@@ -23,6 +19,10 @@ o
  +--'note'
  |     |
  |     +-- 'contents': Rich text or HTML notes pertaining to Feed
+ |
+ +--'comment'
+ |     |
+ |     +-- 'contents': A slashdot-style comment tree
  |
  +--'data'
       |
@@ -90,4 +90,10 @@ The 'data' element is the main center point of the Feed. It contains a 'visualVi
 
 ## plugin
 
-The 'plugin' element defines the transition from one data view to another. It contains a library of operations to perform on the data, and once executed, the results are nested into another 'data' element off this 'plugin'.
+The 'plugin' element defines the transition from one data view to another. It contains the following elements:
+
+* <tt>contents</tt>: a list of plugins that can operate on the contents of the 'data' container
+* <tt>treeInfo</tt>: a list of branches from this level. Each plugin that is run against the 'data' container will create a new <tt>selected-<N></tt> tree.
+* <tt>selected-0</tt>: a branch to the results of the first plugin that had been selected.
+* <tt>selected-1</tt>: a branch to the results of the second plugin that might have been selected at this level.
+

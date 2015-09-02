@@ -60,3 +60,25 @@ o
                             :
                             
 ```
+
+As is evident in the tree view above, a Feed contains at the "top" level four elements: 'comment', 'title', 'note', and 'data'.
+
+## title
+
+This is the title of the Feed and can contain UI elements (delete, share, etc).
+
+## note
+
+The 'note' element is a rich-text (HTML) widget allowing for free form annotations to the Feed. This can be a textual description of an experiment, images, links, etc.
+
+## comment
+
+The 'comment' element is a slashdot-style set of comments made by various users who share the Feed.
+
+## data
+
+The 'data' element is the main center point of the Feed. It contains a 'visualView' (i.e. an embedded visual viewer), a 'fileView' (i.e. an embedded file system browser), and a 'plugin' element.
+
+## plugin
+
+The 'plugin' element defines the transition from one data view to another. It contains a library of operations to perform on the data, and once executed, the results are nested into another 'data' element off this 'plugin'.

@@ -14,6 +14,10 @@ ChRIS "Ultron" is designed as fully-fledged web-service, with a clean separation
 
 Two API paradigms are available: a REST API and a more conventional RPC-type API.
 
+## REST API
+
+The REST API is the preferred method of interacting with ChRIS. Due to the internal tree-like organization of users/feeds/components, a REST API is ideal for interrogating and interacting with aspects of the data tree.
+
 ## RPC API
 
 ### RPC API decomposition

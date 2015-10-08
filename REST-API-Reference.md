@@ -1,5 +1,7 @@
 # REST API Reference
 
+**THIS PAGE HAS OBSOLETE INFORMATION. UPDATES SOON**
+
 ## Overview
 
 This page details the REST API reference to ChRIS.

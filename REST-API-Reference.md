@@ -58,13 +58,19 @@ GET /v1/Feeds/NAME_Feed-1/comment
 GET /v1/Feeds/NAME_Feed-1/data
 ````
 
+#### Get the <tt>data/dataView</tt> component of Feed with name <tt>Feed-1</tt>
+
+````
+GET /v1/Feeds/NAME_Feed-1/data/dataView
+````
+
 #### Get the plugin tree associated with the data of Feed with name <tt>Feed-1</tt>
 
 ````
 GET /v1/Feeds/NAME_Feed-1/data/plugin
 ````
 
-### PUT verbs
+### PUT verbs (not yet implemented as of 13-Oct-2015)
 
 #### Create a new Feed 
 

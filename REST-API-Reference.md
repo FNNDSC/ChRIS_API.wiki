@@ -1,6 +1,6 @@
 # REST API Reference
 
-**THIS PAGE HAS OBSOLETE INFORMATION. UPDATES SOON**
+(Updated 13-Oct-2015)
 
 ## Overview
 
@@ -28,37 +28,40 @@ To explicitly return of list of Feeds-by-ID:
 GET /v1/Feeds/ID_*
 ```
 
-
 #### Load a specific Feed
 
-To load a specific Feed, i.e. Feed 1234
+To load a specific Feed, i.e. a Feed with name <tt>Feed-1</tt>,
 
 ````
-GET /v1/Feeds/1234
+GET /v1/Feeds/NAME_Feed-1
 ```
 
-#### Get a list of Plugins at the Feed level
+#### Get a the plugin tree at the Feed level
+
+(not yet implemented as of 13-Oct-2015).
 
 ````
-GET /v1/Feeds/Plugins
+GET /v1/Feeds/plugin
 ````
 
-#### Get a list of dataviews for a given feed
+#### Get a the <tt>note</tt>, <tt>comment</tt>, and <tt>title</tt> elements of a Feed with name <tt>Feed-1</tt>
 
 ````
-GET /v1/Feeds/1234/DataViews
+GET /v1/Feeds/NAME_Feed-1/note
+GET /v1/Feeds/NAME_Feed-1/title
+GET /v1/Feeds/NAME_Feed-1/comment
 ````
 
-#### Get the specific contents of the root DataView
+#### Get the <tt>data</tt> component of Feed with name <tt>Feed-1</tt>
 
 ````
-GET /v1/Feeds/1234/DataViews/0
+GET /v1/Feeds/NAME_Feed-1/data
 ````
 
-#### Get the plugins associated with a dataView
+#### Get the plugin tree associated with the data of Feed with name <tt>Feed-1</tt>
 
 ````
-GET /v1/Feeds/1234/DataViews/Plugins
+GET /v1/Feeds/NAME_Feed-1/data/plugin
 ````
 
 ### PUT verbs

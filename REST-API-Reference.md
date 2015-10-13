@@ -14,7 +14,20 @@ This page details the REST API reference to ChRIS.
 GET /v1/Feeds
 ````
 
-This returns a list of Feed IDs
+This returns a list of Feeds, defaulting to Feeds-by-name 
+
+To explicitly return a list of Feeds-by-name:
+
+```
+GET /v1/Feeds/NAME_*
+```
+
+To explicitly return of list of Feeds-by-ID:
+
+```
+GET /v1/Feeds/ID_*
+```
+
 
 #### Load a specific Feed
 
